@@ -22,7 +22,7 @@
     "deploy-commands": "ts-node deploy-commands.ts"
   },
   "dependencies": {
-    "discord.js": "^14.28.1",
+    "discord.js": "^14.29.0",
     "dotenv": "^18.0.10",
     "google-images": "^2.1.0",
     "winston": "^3.19.0"
@@ -31,13 +31,13 @@
     "@eslint/js": "^10.0.1",
     "@tsconfig/node-lts": "^24.0.1",
     "@types/google-images": "^2.1.4",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
-    "prettier": "^3.10.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3",
     "ts-node": "^10.9.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.79.0"
   }
 }
